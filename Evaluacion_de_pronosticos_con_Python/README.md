@@ -46,7 +46,9 @@ Cada corrida de `experimentos.py` se guarda en `resultados/corridas/<run_id>/`.
 
 ### Resultados principales
 
-- **Modelo a 1 hora:** el bosque aleatorio tiene el menor error en la prueba de 14 días (MAE 24.87 MW), seguido de la regresión lineal (26.26 MW). La línea base estacional da 68.92 MW.
+Las gráficas que respaldan estos resultados son [`mae_por_contexto.png`](./resultados/corridas/20261204_115212/mae_por_contexto.png) (MAE por ventana, gap y horizonte) y [`ultima_semana_notebook.png`](./resultados/corridas/20261204_115212/ultima_semana_notebook.png) (última semana de prueba a 1 hora).
+
+- **Modelo a 1 hora:** el bosque aleatorio tiene el menor error en la prueba de 14 días (MAE 24.87 MW), seguido de la regresión lineal (26.26 MW). La línea base estacional da 68.92 MW. Ver [`ultima_semana_notebook.png`](./resultados/corridas/20261204_115212/ultima_semana_notebook.png).
 - **Ventana de entrenamiento:** el historial completo es el mejor contexto. Con una ventana de una semana, el error del bosque aleatorio sube de 24.87 a 32.41 MW.
 - **Gap:** el efecto es pequeño. A 1 hora con historial completo, el MAE cambia 0.2 MW entre gap 0 y 168 horas.
 - **Horizonte:** el mejor MAE sube de 24.67 MW (1 hora) a unos 34 MW (24 horas, 48 horas y 1 semana).
