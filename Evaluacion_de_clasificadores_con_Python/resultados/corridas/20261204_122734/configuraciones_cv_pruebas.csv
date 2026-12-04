@@ -1,0 +1,15 @@
+familia,configuracion,referencia,metrica,media_diferencia,desv_diferencia,pliegues_mejores,n,p_t_pareada
+Bosque aleatorio,"RF hojas=1, profundidad=sin límite","RF hojas=4, profundidad=sin límite (notebook)",average_precision,-0.020092348423479643,0.012599431312316655,0,5,0.02346245132850911
+Bosque aleatorio,"RF hojas=1, profundidad=sin límite","RF hojas=4, profundidad=sin límite (notebook)",roc_auc,-0.008788556669429303,0.005914197863993636,0,5,0.029301297727583255
+Bosque aleatorio,"RF hojas=10, profundidad=sin límite","RF hojas=4, profundidad=sin límite (notebook)",average_precision,0.0057513788483450345,0.005135601097956536,4,5,0.06646899301328596
+Bosque aleatorio,"RF hojas=10, profundidad=sin límite","RF hojas=4, profundidad=sin límite (notebook)",roc_auc,0.007340822246072976,0.00335430080840492,5,5,0.008081137755587093
+Bosque aleatorio,"RF hojas=4, profundidad=5","RF hojas=4, profundidad=sin límite (notebook)",average_precision,0.0041792520459514645,0.007536985547889434,3,5,0.2827809557385152
+Bosque aleatorio,"RF hojas=4, profundidad=5","RF hojas=4, profundidad=sin límite (notebook)",roc_auc,0.006395072119430046,0.004554541717738947,5,5,0.03485838700009183
+Bosque aleatorio,"RF hojas=10, profundidad=5","RF hojas=4, profundidad=sin límite (notebook)",average_precision,0.003044084461054164,0.010196625709098297,3,5,0.5409595616211016
+Bosque aleatorio,"RF hojas=10, profundidad=5","RF hojas=4, profundidad=sin límite (notebook)",roc_auc,0.007022662829907334,0.005420378782455889,5,5,0.04424831969070987
+Regresión logística,LR C=0.01,LR C=1 (notebook),average_precision,-0.000767868847022124,0.007086037417945558,2,5,0.8204578421398429
+Regresión logística,LR C=0.01,LR C=1 (notebook),roc_auc,0.0004946610497388315,0.0026528921578409543,3,5,0.6981265520964451
+Regresión logística,LR C=0.1,LR C=1 (notebook),average_precision,-5.623397495092552e-05,0.0017643390975668636,2,5,0.9466046060352659
+Regresión logística,LR C=0.1,LR C=1 (notebook),roc_auc,0.0002556828839618941,0.0005074030826117573,3,5,0.32286141906662746
+Regresión logística,LR C=10,LR C=1 (notebook),average_precision,-0.00022191694963451524,0.0001723659368880323,1,5,0.04506371867189132
+Regresión logística,LR C=10,LR C=1 (notebook),roc_auc,-7.909263119409982e-05,7.823444042480753e-05,0,5,0.08662329705418936

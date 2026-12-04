@@ -1,0 +1,42 @@
+{
+  "run_id": "20261204_122734",
+  "fecha": "2026-12-04T12:27:34",
+  "tarea": "todo",
+  "datos": "equipment_fault_classification.csv",
+  "registros": 3200,
+  "prevalencia": 0.126875,
+  "variables": [
+    "machine_age_years",
+    "temperature_c",
+    "vibration_mm_s",
+    "pressure_bar",
+    "throughput_units_h",
+    "maintenance_days_ago",
+    "operator_experience_years",
+    "ambient_humidity_pct",
+    "sensor_drift"
+  ],
+  "semillas_ejecuciones": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "test_size": 0.25,
+  "umbral": 0.5,
+  "cv_splits": 5,
+  "cv_random_state": 2026,
+  "python": "3.12.12",
+  "plataforma": "macOS-26.0.1-arm64-arm-64bit",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.9.1",
+  "numpy": "2.5.5",
+  "log": "20261204_122734.log",
+  "duracion_segundos": 10.3
+}
