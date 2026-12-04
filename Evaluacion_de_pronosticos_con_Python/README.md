@@ -1,4 +1,59 @@
-# Avance: Evaluacion_de_pronosticos_con_Python
+# Evaluación de pronósticos con Python
+
+> Realizar las actividades del notebook y posteriormente comparar el rendimiento de los modelos usando diferentes contextos de evaluación:
+> - Variar la ventana de entrenamiento 1, 2, 3 semanas
+> - Variar el gap, 24 horas, 1 semana
+> - Variar el horizonte, 24 horas, 48 horas, 1 semana
+>
+> Analizar el rendimiento con gráficos.
+
+Esta carpeta contiene el notebook con las actividades, los scripts de experimentos, las pruebas y los resultados de las corridas.
+
+### Archivos
+
+| Archivo | Descripción |
+|---|---|
+| [`02_pronostico_actividad.ipynb`](./02_pronostico_actividad.ipynb) | Notebook con las actividades 1 a 8, sus respuestas, la comparación de contextos (sección 9) y la conclusión. |
+| [`experimentos.py`](./experimentos.py) | Ejecuta la grilla de 48 contextos con tres modelos y guarda los resultados. |
+| [`test_experimentos.py`](./test_experimentos.py) | 15 pruebas automáticas, incluida la verificación de que no hay fuga de información. |
+| [`hourly_energy_demand.csv`](./hourly_energy_demand.csv) | Datos: demanda eléctrica horaria sintética, 2024-01-01 a 2025-12-31. |
+| [`pyproject.toml`](./pyproject.toml) | Dependencias del proyecto. |
+
+### Cómo ejecutar
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install pandas numpy scikit-learn matplotlib pytest nbformat nbclient ipykernel
+.venv/bin/python -m pytest -q          # 15 pruebas
+.venv/bin/python experimentos.py       # corre la grilla y guarda resultados
+.venv/bin/python experimentos.py --historial
+```
+
+### Índice de resultados
+
+Cada corrida de `experimentos.py` se guarda en `resultados/corridas/<run_id>/`.
+
+| Resultado | Ruta | Qué muestra |
+|---|---|---|
+| Historial de corridas | [`resultados/historial.csv`](./resultados/historial.csv) | Todas las filas de todas las corridas: modelo, ventana, gap, horizonte, MAE, RMSE y sMAPE. |
+| Métricas de la corrida `20261204_115212` | [`metricas.csv`](./resultados/corridas/20261204_115212/metricas.csv) | 159 filas: notebook, validación cruzada y grilla. |
+| Configuración de la corrida | [`config.json`](./resultados/corridas/20261204_115212/config.json) | Parámetros, versiones de paquetes y fecha de la corrida. |
+| Gráfica de la grilla | [`mae_por_contexto.png`](./resultados/corridas/20261204_115212/mae_por_contexto.png) | MAE por ventana, gap y horizonte para los tres modelos. |
+| Última semana de prueba | [`ultima_semana_notebook.png`](./resultados/corridas/20261204_115212/ultima_semana_notebook.png) | Demanda observada frente a los tres modelos, horizonte de 1 hora. |
+| Gráfica de la grilla desde el notebook | [`mae_por_contexto_notebook.png`](./resultados/mae_por_contexto_notebook.png) | La misma gráfica, generada al ejecutar la sección 9 del notebook. |
+
+![MAE por contexto de evaluación](./resultados/corridas/20261204_115212/mae_por_contexto.png)
+
+### Resultados principales
+
+- **Modelo a 1 hora:** el bosque aleatorio tiene el menor error en la prueba de 14 días (MAE 24.87 MW), seguido de la regresión lineal (26.26 MW). La línea base estacional da 68.92 MW.
+- **Ventana de entrenamiento:** el historial completo es el mejor contexto. Con una ventana de una semana, el error del bosque aleatorio sube de 24.87 a 32.41 MW.
+- **Gap:** el efecto es pequeño. A 1 hora con historial completo, el MAE cambia 0.2 MW entre gap 0 y 168 horas.
+- **Horizonte:** el mejor MAE sube de 24.67 MW (1 hora) a unos 34 MW (24 horas, 48 horas y 1 semana).
+
+---
+
+## Avance
 
 **Proyecto:** Evaluacion_de_pronosticos_con_Python
 **Entorno:** `.venv` (Python 3.12.12, pandas 3.1.2, scikit-learn 1.9.1, numpy 2.5.5, matplotlib 3.11.2, pytest 9.2.0)
