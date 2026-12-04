@@ -1,6 +1,6 @@
-# Avance: Evaluación_de_pronósticos_con_Python
+# Avance: Evaluacion_de_pronosticos_con_Python
 
-**Proyecto:** Evaluación_de_pronósticos_con_Python
+**Proyecto:** Evaluacion_de_pronosticos_con_Python
 **Entorno:** `.venv` (Python 3.12.12, pandas 3.1.2, scikit-learn 1.9.1, numpy 2.5.5, matplotlib 3.11.2, pytest 9.2.0)
 **Corrida de referencia:** `20261204_115212`
 
