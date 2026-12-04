@@ -4,7 +4,7 @@ Repositorio de tareas del curso.
 
 ## Tareas
 
-- [Evaluación de pronósticos con Python](./Evaluación%20de%20pronósticos%20con%20Python/) — entrega 12 nov.
+- [Evaluación de pronósticos con Python](./Evaluación%20de%20pronósticos%20con%20Python/).
 
 ## Cómo ejecutar la tarea de pronósticos
 
